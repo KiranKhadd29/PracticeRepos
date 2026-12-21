@@ -1,0 +1,7 @@
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\bin\Debug\InterviwPractice.exe.config
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\bin\Debug\InterviwPractice.exe
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\bin\Debug\InterviwPractice.pdb
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\obj\Debug\InterviwPractice.csproj.AssemblyReference.cache
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\obj\Debug\InterviwPractice.csproj.CoreCompileInputs.cache
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\obj\Debug\InterviwPractice.exe
+D:\Personal\Practice\cSharp\repos\PracticeRepos\InterviwPractice\obj\Debug\InterviwPractice.pdb
