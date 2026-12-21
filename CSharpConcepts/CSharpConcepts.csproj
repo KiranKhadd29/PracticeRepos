@@ -48,7 +48,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>CSharpConcepts.StringAndStringBuilderStudy</StartupObject>
+    <StartupObject>CSharpConcepts.InheritanceChild</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
